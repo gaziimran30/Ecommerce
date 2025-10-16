@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecomerce Website</title>
+    <link rel="stylesheet" href="output.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body class="font-roboto">
+    <header class="px-20 pt-6 bg-[#F4F4F5] h-auto md:h-screen">
+        <div class="flex items-center justify-between border-b-1 border-[#B7B7B8] pb-2.5">
+            <div>
+                <i class="ri-search-line"></i>
+            </div>
+            <div>
+                <a href=""><img src="img/logo.png"></a>
+            </div>
+            <div class="flex items-center gap-2 md:gap-4">
+                <div class="flex flex-col md:flex-row items-center md:gap-2">
+                    <i class="ri-user-fill"></i>
+                    <span>Account</span>
+                </div>
+                <div class="flex flex-col md:flex-row items-center md:gap-2">
+                    <i class="ri-shopping-bag-fill"></i>
+                    <span>Shoping</span>
+                </div>
+            </div>
+        </div>
+
+        <nav
+            class="navLink py-3 absolute top-[-100%] duration-500 left-0 md:static w-full md:w-auto h-[55vh] md:h-auto bg-amber-400 md:bg-transparent">
+            <ul class="flex flex-col md:flex-row items-center justify-between space-y-5 md:space-y-0 pt-6 md:pt-0">
+                <li><a class="" href="">Jewelry & Accessories</a></li>
+                <li><a class="" href="">Clothing & Shoes</a></li>
+                <li><a class="" href="">Home & Living</a></li>
+                <li><a class="" href="">Wedding & Party</a></li>
+                <li><a class="" href="">Toys & Entertainment</a></li>
+                <li><a class="" href="">Art & Collectibles</a></li>
+                <li><a class="" href="">Craft Supplies & Tools</a></li>
+            </ul>
+        </nav>
+        <div class="block text-right md:hidden">
+            <i class="ri-menu-line text-2xl"></i>
+        </div>
+        <section class="flex flex-col md:flex-row items-center gap-10 md:gap-0 py-8">
+            <div class="basis-1/2 space-y-4 md:space-y-7">
+                <h3 class="text-6xl">Collections</h3>
+                <p class="text-lg leading-10">you can explore ans shop many differnt collection
+                    from various barands here.</p>
+                <button class="bg-[#1E2832] text-white px-5 py-2 cursor-pointer" type="button"><i
+                        class="ri-shopping-bag-fill pr-2"></i>Shop
+                    Now</button>
+            </div>
+            <div class="basis-1/2">
+                <img class="w-auto md:w-[350px] mx-auto outline-2 outline-[#B7B7B8] rounded-ss-[120px] rounded-ee-[120px]"
+                    src="img/hero.jpg">
+            </div>
+        </section>
+    </header>
+    <section class="px-20 py-12">
+        <div class="swiper">
+
+            <div class="swiper-wrapper">
+                <div class="swiper-slide mx-auto"><img src="img/00.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/01.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/03.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/02.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/04.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/00.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/01.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/03.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/02.png"></div>
+                <div class="swiper-slide mx-auto"><img src="img/04.png"></div>
+            </div>
+    </section>
+    <section class="px-20 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-5 pl-0 md:pl-12">
+            <div class="relative">
+                <p
+                    class=" md:-rotate-90 absolute left-0 md:-left-70 bottom-116 sm:bottom-150 md:bottom-68 text-xl sm:text-2xl md:text-3xl uppercase">
+                    Explore
+                    new and
+                    popular
+                    styles
+                </p>
+                <div>
+                    <img src="img/image-category-1.png">
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-5">
+                <div class="space-y-5">
+                    <div>
+                        <img class="" src="img/item-category.png">
+                    </div>
+                    <div>
+                        <img class="" src="img/item-category-2.png">
+                    </div>
+                </div>
+                <div class="space-y-5">
+                    <div class="relative">
+                        <img class="" src="img/item-category-1.png">
+                        <span
+                            class="absolute left-0 top-5 bg-gray-800 px-3 py-1 text-white text-sm font-semibold">SALE</span>
+                    </div>
+                    <div>
+                        <img class="" src="img/item-category-hover 1.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="px-20 py-12">
+        <div class="py-8">
+            <h2 class="text-4xl text-center">Or subscribe to the newsletter</h2>
+        </div>
+        <div class="flex items-center justify-between py-5">
+            <div>
+                <ul class="flex items-center gap-5 md:gap-10">
+                    <li>All Products</li>
+                    <li>T-Shirt</li>
+                    <li>Hoodies</li>
+                    <li>Jacket</li>
+                </ul>
+            </div>
+            <button class="bg-[#1E2832] text-white px-2.5 py-1 cursor-pointer" type="button"><i
+                    class="ri-filter-fill pr-1"></i>Filter</button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 items-center gap-5">
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-3.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Adicolor Classics Joggers</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Dress</small>
+                        <span>$63.85</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-4.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Nike Sportswear Futura Luxe</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Bag</small>
+                        <span>$130.00</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-5.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Geometric print Scarf</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Scarf</small>
+                        <span>$53.00</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Yellow Reserved Hoodie</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Dress</small>
+                        <div class="space-x-2">
+                            <span>$364.00</span>
+                            <span>$155.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-7.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Basic Dress Green</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Dress</small>
+                        <span>$236.00</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-6.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Nike Air Zoom Pegasus</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Shoe</small>
+                        <div class="space-x-2">
+                            <span>$220.00</span>
+                            <span>$198.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-1.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Nike Repel Miler</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Dress</small>
+                        <span>$120.50</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-2.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Nike Sportswear Futura Luxe</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Glasses</small>
+                        <span>$160.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="pt-9">
+        <div
+            class="bg-[url(img/background.png)] h-screen md:h-[90vh] bg-center bg-cover md:bg-size-[100%_100%] w-auto md:w-full relative">
+            <div class="absolute top-1/2 left-[20%] sm:left-[38%] md:left-[60%] -translate-y-1/2 space-y-10">
+                <h2 class="text-5xl text-white font-bold italic">ZARA</h2>
+                <p class="text-white w-sm leading-7">Lustrous yet understated. The new evening
+                    wear collection exclusively offered at the
+                    reopened Giorgio Armani boutique in Los
+                    Angeles.</p>
+                <button class="px-6 py-2 bg-white text-black cursor-pointer" type="button">See Collection</button>
+            </div>
+        </div>
+    </section>
+    <section class="px-20 py-12">
+        <div class="py-8">
+            <h2 class="text-4xl text-center font-bold">Best Sellers</h2>
+        </div>
+        <div class="flex items-center justify-between py-5">
+            <div>
+                <ul class="flex items-center gap-5 md:gap-10">
+                    <li>All Products</li>
+                    <li>T-Shirt</li>
+                    <li>Hoodies</li>
+                    <li>Jacket</li>
+                </ul>
+            </div>
+            <button class="bg-[#1E2832] text-white px-2.5 py-1 cursor-pointer" type="button"><i
+                    class="ri-filter-fill pr-1"></i>Filter</button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 items-center gap-5">
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-7.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Basic Dress Green</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Dress</small>
+                        <span>$236.00</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-4.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Nike Sportswear Futura Luxe</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Bag</small>
+                        <span>$130.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Yellow Reserved Hoodie</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Dress</small>
+                        <div class="space-x-2">
+                            <span>$364.00</span>
+                            <span>$155.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="w-full" src="img/image-product-6.png">
+                </div>
+                <div class="px-2 py-4">
+                    <p>Nike Air Zoom Pegasus</p>
+                    <div class="flex items-center justify-between pt-2">
+                        <small>Shoe</small>
+                        <div class="space-x-2">
+                            <span>$220.00</span>
+                            <span>$198.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="px-20 py-14 bg-[#F4F4F5]">
+        <div>
+            <h2 class="text-4xl text-center font-semibold">Follow products and discounts on Instagram</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 items-center gap-5 mt-8">
+                <img src="img/image-product-12.png">
+                <img src="img/image-product-11.png">
+                <img src="img/image-product-9.png">
+                <img src="img/image-product-13.png">
+                <img src="img/image-product-10.png">
+                <img src="img/image-product-8.png">
+            </div>
+        </div>
+        <div class="pt-12 text-center">
+            <h2 class="text-4xl font-semibold">Or subscribe to the newsletter</h2>
+            <div class="pt-10">
+                <input class="w-3xs sm:w-2xs md:w-sm pl-4 outline-none mr-5 border-b-2 py-1.5" type="email"
+                    placeholder="Email Address..">
+                <button class="px-4 py-1.5 font-semibold text-[#1E2832] border-b-2 cursor-pointer"
+                    type="button">Submit</button>
+            </div>
+        </div>
+    </section>
+    <footer class="px-20 py-14">
+        <div class="grid grid-cols-2 md:grid-cols-4 justify-between items-start text-center">
+            <div class="space-y-4 text-left">
+                <img src="img/logo.png">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit, sed do eiusmod tempor incididunt ut labore et
+                    dolore magna aliqua</p>
+                <div class="space-x-2.5">
+                    <i class="ri-facebook-fill text-xl"></i>
+                    <i class="ri-twitter-fill text-xl"></i>
+                    <i class="ri-linkedin-fill text-xl"></i>
+                    <i class="ri-instagram-line text-xl"></i>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <div class="flex flex-col space-y-3 text-left">
+                    <h6 class="uppercase text-lg font-bold">catalog</h6>
+                    <a href="">Necklaces</a>
+                    <a href="">Hoodies</a>
+                    <a href="">Jewelry Box</a>
+                    <a href="">T-Shirt</a>
+                    <a href="">Jacket</a>
+                </div>
+            </div>
+            <div class="flex justify-start md:justify-center">
+                <div class="flex flex-col space-y-3 text-left">
+                    <h6 class="uppercase text-lg font-bold">About us</h6>
+                    <a href="">Our Producers</a>
+                    <a href="">Sitemap</a>
+                    <a href="">FAQ</a>
+                    <a href="">About Us</a>
+                    <a href="">Terms & Conditions</a>
+                </div>
+            </div>
+            <div class="flex justify-end md:justify-center mr-4">
+                <div class="flex flex-col space-y-3 text-left">
+                    <h6 class="uppercase text-lg font-bold">customer services</h6>
+                    <a href="">Contact Us</a>
+                    <a href="">Track Your Order</a>
+                    <a href="">Product Care & Repair</a>
+                    <a href="">Book An Appointment</a>
+                    <a href="">Shipping & Returns</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="myScript.js"></script>
+</body>
+
+</html>
